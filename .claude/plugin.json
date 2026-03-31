@@ -1,0 +1,17 @@
+{
+  "name": "web-app-studio",
+  "version": "1.0.0",
+  "description": "Reusable Claude Code plugin for building web apps with Next.js, Vercel, Cloudflare, Supabase, and Google Gemini image generation (Nano Banana 2)",
+  "agents": "./agents",
+  "commands": "./commands",
+  "skills": "./skills",
+  "triggers": {
+    "intake-agent": ["build a website", "new site", "start new project", "new project"],
+    "brand-guardian": ["check brand", "design tokens", "brand consistency", "update colors"],
+    "ui-designer": ["design a page", "new component", "scaffold UI", "create layout", "wireframe"],
+    "frontend-developer": ["implement", "build component", "write the code", "create page"],
+    "backend-architect": ["add database", "set up supabase", "add auth", "add AI search", "activate backend"],
+    "devops-automator": ["set up deployment", "configure environments", "add CI/CD", "deploy setup"],
+    "test-writer-fixer": ["write tests", "add tests", "fix tests", "test coverage"]
+  }
+}

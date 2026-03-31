@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/blaw/.claude/**)",
+      "Read(//Users/blaw/.claude/projects/**)",
+      "Bash(mkdir -p /Users/blaw/projects/house/.claude)",
+      "Bash(cp -r /Users/blaw/projects/web-app-studio/agents /Users/blaw/projects/house/.claude/agents)",
+      "Bash(cp -r /Users/blaw/projects/web-app-studio/commands /Users/blaw/projects/house/.claude/commands)",
+      "Bash(cp -r /Users/blaw/projects/web-app-studio/skills /Users/blaw/projects/house/.claude/skills)",
+      "Bash(cp /Users/blaw/projects/web-app-studio/.claude-plugin/plugin.json /Users/blaw/projects/house/.claude/plugin.json)",
+      "Bash(npx:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"Initial scaffold: ever-housing Next.js project:*)"
+    ]
+  }
+}
